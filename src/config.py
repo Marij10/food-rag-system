@@ -32,7 +32,8 @@ TESTS_DIR = ROOT_DIR / "tests"
 # Dataset
 # ===================================
 
-FOOD_DATASET_PATH = DATA_DIR / "FoodDataSet.json"
+# FOOD_DATASET_PATH = DATA_DIR / "FoodDataSet.json"
+FOOD_DATASET_PATH = DATA_DIR / "raw" / "FoodDataSet.json"
 
 # ===================================
 # ChromaDB
