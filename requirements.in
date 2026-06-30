@@ -1,0 +1,38 @@
+# ==========================
+# Core AI Stack
+# ==========================
+
+google-genai
+chromadb
+sentence-transformers
+torch
+
+# ==========================
+# Data Processing
+# ==========================
+
+numpy
+pandas
+
+# ==========================
+# Configuration
+# ==========================
+
+python-dotenv
+pydantic
+
+# ==========================
+# CLI
+# ==========================
+
+rich
+tqdm
+
+# ==========================
+# Development
+# ==========================
+
+pytest
+black
+isort
+ruff
