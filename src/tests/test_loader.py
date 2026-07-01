@@ -1,4 +1,4 @@
-from loaders.food_loader import FoodDataLoader
+from src.loaders.food_loader import FoodDataLoader
 
 loader = FoodDataLoader()
 

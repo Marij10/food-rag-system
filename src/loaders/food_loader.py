@@ -12,9 +12,9 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
-from config import FOOD_DATASET_PATH
-from logger import logger
-from models.schemas import FoodItem
+from src.config import FOOD_DATASET_PATH
+from src.logger import logger
+from src.models.schemas import FoodItem
 
 
 class FoodDataLoader:
