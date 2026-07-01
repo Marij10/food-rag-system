@@ -14,7 +14,7 @@ from pydantic import ValidationError
 
 from config import FOOD_DATASET_PATH
 from logger import logger
-from schemas import FoodItem
+from models.schemas import FoodItem
 
 
 class FoodDataLoader:
