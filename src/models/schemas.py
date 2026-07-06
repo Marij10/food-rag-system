@@ -153,7 +153,7 @@ class FoodItem(BaseModel):
                 f"Nutrition: {', '.join(nutrition_parts)}"
             )
 
-        return ". ".join(
+        return "\n".join(
         section
         for section in sections
         if section and not section.endswith(": ")
